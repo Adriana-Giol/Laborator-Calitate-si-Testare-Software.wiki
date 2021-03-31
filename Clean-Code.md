@@ -1,0 +1,1 @@
+Principiile Clean Code
